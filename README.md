@@ -23,17 +23,10 @@ The analysis focuses on:
 ```text
 Technology-Market-Analysis/
 ├── Data/
-│   ├── Customers.csv
 │   ├── Data_Dictionary.csv
-│   ├── Exchange_Rates.csv
-│   ├── Products.csv
-│   ├── Sales.csv
 │   └── Stores.csv
-├── Power-BI/
-│   └── Technology_Market_Analysis.pbix
-├── SQL/
-│   └── technology_market_analysis.sql
-└── Technology_Market_Analysis.db
+└── SQL/
+    └── technology_market_analysis.sql
 ```
 
 ## Dataset
@@ -70,9 +63,9 @@ These figures describe the supplied dataset and are not claims about real-world 
 
 The SQL script includes table inspection, record counts, transaction summaries, currency breakdowns, product-category and brand analysis, and sales-to-products joins.
 
-## Power BI report
+## Remaining project assets
 
-Open `Power-BI/Technology_Market_Analysis.pbix` with Power BI Desktop to view the report.
+The original project archive also contains the larger customer, exchange-rate, product and sales CSV files, the Power BI report, and the SQLite database. Those assets still need to be added to this repository; the current GitHub connection could create the documentation and smaller text files, but could not transfer the larger files from the uploaded archive.
 
 ## Notes and limitations
 
